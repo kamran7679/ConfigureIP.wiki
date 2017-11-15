@@ -12,3 +12,5 @@ The application has been written in Visual Studio 2015.
 If you find it useful, star it.
 
 For any questions & querry contact me at kamran7679@gmail.com
+
+![switch ip](https://github.com/kamran7679/ConfigureIP/blob/master/SetIP/Configure%20ip.PNG)
