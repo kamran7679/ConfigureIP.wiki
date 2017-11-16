@@ -9,7 +9,7 @@ Any one can use this application by setting their specific IP information in App
 
 It is a standalone application written in Visual Studio 2015. No installation needed.
 
-If you find it useful, star it.
+If you find it useful, star it. 😃 
 
 For any questions & querry contact me at kamran7679@gmail.com
 
